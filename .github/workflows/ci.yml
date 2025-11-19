@@ -1,0 +1,16 @@
+name: Hello DevOps CI
+
+on:
+  push:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repo
+        uses: actions/checkout@v3
+
+      - name: Print Message
+        run: echo "Hello DevOps Pipeline Running Successfully!"
